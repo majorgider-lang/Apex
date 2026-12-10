@@ -1,15 +1,10 @@
-// 1) Create a Firebase project, add a Web app, and paste its settings below.
-// 2) Set ADMIN_EMAIL to the REAL email address you will register first.
-//    That account can remove users, delete any message and create groups.
-//    Use the same address inside firestore.rules.
-//
-// These web settings are not secrets. Your data is protected by firestore.rules.
-
 export const firebaseConfig = {
-  apiKey: "PASTE_API_KEY",
-  authDomain: "PASTE_PROJECT_ID.firebaseapp.com",
-  projectId: "PASTE_PROJECT_ID",
-  appId: "PASTE_APP_ID"
+  apiKey: "AIzaSyCUabZ2s_6f4UR98ayQAcal1EQVedQuI_o",
+  authDomain: "apex-chat-20d1e.firebaseapp.com",
+  projectId: "apex-chat-20d1e",
+  storageBucket: "apex-chat-20d1e.firebasestorage.app",
+  messagingSenderId: "689318428127",
+  appId: "1:689318428127:web:60c4e2b8865b8f560d186a"
 };
 
-export const ADMIN_EMAIL = "admin@example.com";
+export const ADMIN_EMAIL = "majorgider@gmail.com";
